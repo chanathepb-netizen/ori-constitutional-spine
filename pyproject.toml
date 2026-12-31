@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ori-constitutional-spine"
+version = "1.0.0"
+description = "A Spine, Not a Leash: zero-dependency 6-pillar agent governance, Machloket dissent ledger, Teshuvah repair, Shmita pruning, Discernment Core, and Proof-of-Responsibility library."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["ai-safety", "agent-governance", "guardrails", "machloket", "dignity-gate", "proof-of-responsibility"]
+
+[project.urls]
+Homepage = "https://ori-sovereign-portal.chanathep-b.workers.dev"
+Funding = "https://www.drips.network/app/projects/github/chanathepb-netizen/ori-constitutional-spine"
+
+[tool.setuptools.packages.find]
+include = ["ori_spine*"]
