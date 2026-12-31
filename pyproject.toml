@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ori-constitutional-spine"
-version = "2.0.0"
-description = "A Spine, Not a Leash: zero-dependency 6-pillar + Seer-28102026 agent governance (3-Axis Orthogonal Matrix, 5-Axis Dignity Metric, Hash-Chained Trajectory, Emergency Freeze, Machloket, Teshuvah, Shmita, Discernment, PoR v2)."
+version = "3.0.0"
+description = "A Spine, Not a Leash: zero-dependency Grand Unified 5-Track seer-28102026 agent governance (Orthogonal Matrix, 5-Axis Dignity Metric, Cardinal Firewalls, Double-Condition Spec, Broken-Tablets Memory, Peer-Challenge Ledger, Yovel Freeze Sunset, TrajectoryChain, PoR v3)."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
